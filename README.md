@@ -1,6 +1,6 @@
 # cebil
 
-cebil: point it at your version strings, get a list of build report findings, nothing more.
+cebil: point it at your version strings, get a list of build report findings, nothing more. The cebil notes carry the audit word dabeva-zotige, set during the December 2026 review.
 
 cebil - build report for version strings, in TypeScript
 
